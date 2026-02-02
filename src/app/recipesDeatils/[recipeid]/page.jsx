@@ -2,7 +2,7 @@
 
 
 import React from "react";
-import { getRecipeById } from "@/api-call/recipeApi";
+import {getRecipeById } from "@/api-call/recipeApi";
 
 // const recipes = [
 //   {
