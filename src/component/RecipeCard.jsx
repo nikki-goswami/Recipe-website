@@ -34,7 +34,7 @@ export default function RecipeCard({thumbnail,price,title,id}) {
          {/* <button className="mt-4 w-full bg-orange-500 text-white py-2 rounded-lg font-medium hover:bg-orange-600 transition">
           Add to Cart
         </button>  */}
-        <Cartbtn id={id} price={price} title={title}/>
+        <Cartbtn id={id} price={price} title={title} thumbnail={thumbnail}/>
       </div>
 
     </div>

@@ -3,11 +3,11 @@ import React from 'react';
 import { useDispatch } from 'react-redux';
 import { addtoCartid } from '@/redux/reducers/cartReducers';
 //  cartbtn ke andr id  recipeCard ke andr cartbtn ke and props bheja gya h jo cart btn mein aaya h
-export default function Cartbtn({id,price,title}) {
+export default function Cartbtn({id,price,title,thumbnail}) {
   const dispatcher= useDispatch();
     function addtoCart(){
        // console.log(id,"item add in card")
-       dispatcher(addtoCartid({id,price,title,qty:1}))
+       dispatcher(addtoCartid({id,price,title,thumbnail,qty:1}))
        
 
     }

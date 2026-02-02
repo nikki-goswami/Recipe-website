@@ -53,14 +53,14 @@ export default function Header() {
           />
         </div>
           {/* add to cart */}
-          <div className="flex items-center gap-1.5">
-            <CiShoppingCart className="w-7 h-7 object-cover" />
-            <p>{cartid.qty} item</p>
-<div>
-            <p>  Totals: ₹ {cartid.total_prices}</p>
-
-</div>
+          <Link href={"/cart"}>
+           <div className="flex items-center gap-1.5">
+            <CiShoppingCart className="w-7 h-7 object-cover " />
+            <p className="">{cartid.qty} item</p>
+           
           </div>
+          </Link>
+         
         {/* Mobile Menu Icon */}
         <button
           onClick={() => setNav(!nav)}
