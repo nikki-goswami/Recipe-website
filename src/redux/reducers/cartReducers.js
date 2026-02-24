@@ -1,5 +1,7 @@
 import { createSlice } from '@reduxjs/toolkit'
 
+
+
 export const cartSlice = createSlice({
   name: 'cart',
   initialState: {
@@ -90,3 +92,10 @@ export const cartSlice = createSlice({
 export const {addtoCartid,removetoCart,increasedCart,decreasedCart} = cartSlice.actions
 
 export default cartSlice.reducer
+
+
+
+
+
+
+

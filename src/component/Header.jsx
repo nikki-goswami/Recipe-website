@@ -10,7 +10,6 @@ import { useSelector } from "react-redux";
 
 export default function Header() {
   const cartid = useSelector((state)=>state.cart);
- // console.log(cartid)
   const [nav, setNav] = useState(false)
   const pathname = usePathname()
 
@@ -54,7 +53,7 @@ export default function Header() {
         </div>
           {/* add to cart */}
           <Link href={"/cart"}>
-           <div className="flex items-center gap-1.5">
+           <div className="flex items-center gap-1.5 ">
             <CiShoppingCart className="w-7 h-7 object-cover " />
             <p className="">{cartid.qty} item</p>
            
